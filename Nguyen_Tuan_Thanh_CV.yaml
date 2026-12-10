@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Nguyen Tuan Thanh
+  location: Hanoi, Vietnam
+  email: thanh4work@icloud.com
+  phone: "+84941558254"
+  sections:
+    profile:
+      - "Aspiring electrical and electronics engineering student passionate about robotics, automation, and integrating hardware with software to solve real-world problems. Enjoys hands-on building, coding, sports, teamwork, and empowering others."
+
+    education:
+      - institution: High School for Gifted Students, VNU University of Science
+        area: Physics
+        start_date: 2023-09
+        end_date: 2026-06
+        location: Hanoi, Vietnam
+        highlights:
+          - "**GPA:** Grade 10: 9.8/10; Grade 11: 9.9/10; Grade 12: 9.9/10"
+          - "Ranked in the Top 1% of the class"
+          - "**Standardized Test Scores:** SAT: 1560 | IELTS: 8.0"
+    # Nên cap khoảng 3 năm gần đây
+    honors_and_awards:
+      - name: "**First Prize** (2026) & **Second Prize** (2025), Vietnam National Physics Olympiad"
+        start_date: 2025
+        end_date: 2026
+        highlights:
+          - Competed twice in the most prestigious Physics Olympiad for Vietnamese students. Ranked \#11 nationwide in 2026 and selected for the Team Selection Test to represent Vietnam in International Olympiads.
+          - Granted exemption from the National High School Graduation Examination and priority admission to universities by the Ministry of Education and Training.
+
+      - name: "#28/442 Category A, Physics Brawl Online"
+        date: 2025
+        highlights:
+          - "Participated the most popular internet competition for high-school Physics enthusiasts worldwide. Led a team of 5 to achieve a top-30 finish despite rampant AI-assisted score inflation."
+      - name: "Recipient of the Vallet Scholarship"
+        date: 2025
+        highlights:
+          - "Awarded the Vallet Scholarship by the Rencontres du Vietnam Foundation in recognition of outstanding academic performance and potential."
+      - name: "**Gold Medal**, HSGS Olympiad"
+        date: 2023
+        highlights:
+          - "Earned a gold medal in the HSGS Olympiad, competing with various gifted schools across Vietnam."
+      - name: "**First Prize**, VNU Physics Olympiad"
+        date: 2025
+        highlights:
+          - "Secured the first prize in the VNU Physics Olympiad, demonstrating exceptional understanding of advanced physics concepts."
+      - name: "**Ranked #1**, Hanoi City Physics Olympiad"
+        date: 2023
+        highlights:
+          - "Competed among ~300 reprentatives from students across 30 districts in Hanoi."
+          - "Ranked first in the city and was directly admitted to HSGS for the outstanding merit."
+
+    engineering_projects:
+      - name: Ping-Pong Ball Automatic Server (Independent Project)
+        date: 2021
+        highlights:
+          - "Designed and built an automatic ping-pong ball launcher during Hanoi's COVID-19 lockdown to enable indoor practice and physical activity for family members."
+          - "Repurposed an impeller as a driving wheel and assembled a working prototype using a utility switch and manually twisted wires."
+          - "Applied hands-on experimentation to create a practical training device inspired by the repetitive ball-feeding methods used by table tennis coaches."
+          - "Developed an interest in engineering through designing, building, and testing a device that addressed an everyday need."
+          - "**Project Demonstration:** [https://youtube.com/shorts/SapTCcKxLS8?feature=share](https://youtube.com/shorts/SapTCcKxLS8?feature=share)"
+      - name: TV Box Bootloader Reverse Engineering (Independent Project)
+        date: 2025
+        highlights:
+          - "Reverse-engineered the bootloader of a proprietary TV Box to run Linux, uncovering manufacturer-obscured hardware and software patterns."
+          - "Progressed across system layers from software API modifications to hardware-level debugging, including soldering debug probes and adjusting USB timings."
+          - "Balanced experimental depth against hardware risk without access to a replacement unit, sharpening engineering judgment and creative problem-solving."
+
+    leadership_and_community_engagement:
+      - company: Gifted Physics Club, Giang Vo Secondary School
+        position: Teaching Assistant
+        location: Hanoi, Vietnam
+        date: 2025
+        highlights:
+          - "Assisted students with physics theory and hands-on activities, encouraging them to investigate physical phenomena beyond textbook explanations."
+          - "Supported students in connecting theoretical principles with practical observations."
+          - "Organized basketball games and physical activities during breaks to foster engagement and teamwork."
+      - company: Physics Brawl Online
+        position: Team Leader
+        start_date: 2024
+        end_date: 2025
+        highlights:
+          - "Formed and led a team in an international online physics competition, coordinating problem-solving strategies and encouraging collaborative reasoning."
+          - "Promoted fair participation, integrity, and open discussion when evaluating different approaches."
+          - "Improved the team's performance from 43rd place in 2024 to 28th place in 2025."
+      - company: Class Badminton Group
+        position: Co-founder & Organizer
+        start_date: 2023
+        end_date: 2024
+        highlights:
+          - "Co-founded and organized a class badminton group to encourage participation in sports and strengthen peer connections."
+          - "Represented the class in the Physics Division's inter-class badminton tournaments, earning third place in both 2023 and 2024."
+
+    extracurricular_activities:
+      - company: Applied Physics & Astronomy Club
+        position: Member
+        start_date: 2023
+        end_date: 2026
+        highlights:
+          - "Explored scientific concepts and applications related to physics and astronomy, broadening understanding of physical phenomena beyond the classroom."
+          - "Developed an appreciation for the connections between theoretical physics and real-world scientific applications."
+      - company: FPT Computer Talents Club
+        position: Member
+        start_date: 2022
+        end_date: 2025
+        highlights:
+          - "Pursued self-directed computer science learning through MOOCs, camps, hackathons, and seminars."
+          - "Built industry connections and learned directly from practicing software engineers, gaining practical insights into professional workflows and real-world software development."
+          - "Collaborated with peers sharing similar interests in programming and technology."
+design:
+  theme: sb2nov
