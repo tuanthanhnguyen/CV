@@ -1,0 +1,71 @@
+name: Build and Release CV PDF
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-release:
+    name: Build & Release PDF
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install RenderCV
+        run: |
+          python -m pip install --upgrade pip
+          pip install "rendercv[full]==2.8"
+
+      - name: Render CV PDF
+        run: |
+          rendercv render Nguyen_Tuan_Thanh_CV.yaml \
+            --output-folder build \
+            --dont-generate-markdown \
+            --dont-generate-html \
+            --dont-generate-png
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: Nguyen_Tuan_Thanh_CV
+          path: build/Nguyen_Tuan_Thanh_CV.pdf
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DATE="$(date -u +%Y-%m-%d)"
+          SHORT_SHA="${GITHUB_SHA::7}"
+          TAG="${DATE}-${SHORT_SHA}"
+          NOTES="Automatically built from commit ${SHORT_SHA} on main."
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" build/Nguyen_Tuan_Thanh_CV.pdf --clobber
+            gh release edit "$TAG" \
+              --title "CV ${TAG}" \
+              --notes "$NOTES" \
+              --latest
+          else
+            gh release create "$TAG" build/Nguyen_Tuan_Thanh_CV.pdf \
+              --target "$GITHUB_SHA" \
+              --title "CV ${TAG}" \
+              --notes "$NOTES" \
+              --latest
+          fi
