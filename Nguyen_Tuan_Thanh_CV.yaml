@@ -135,3 +135,5 @@ design:
     highlights:
       space_above: 0.06cm
       space_between_items: 0.06cm
+  templates:
+    top_note: "*Last updated on MONTH_ABBREVIATION DAY, YEAR*"
