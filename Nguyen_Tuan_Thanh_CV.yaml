@@ -3,7 +3,7 @@ cv:
   name: Nguyen Tuan Thanh
   location: Hanoi, Vietnam
   email: thanh4work@icloud.com
-  phone: "+84941558254"
+  phone: "+84 941558254"
   sections:
     profile:
       - "Aspiring electrical and electronics engineering student passionate about robotics, automation, and integrating hardware with software to solve real-world problems. Enjoys hands-on building, coding, sports, teamwork, and empowering others."
@@ -107,4 +107,31 @@ cv:
           - "Built industry connections and learned directly from practicing software engineers, gaining practical insights into professional workflows and real-world software development."
           - "Collaborated with peers sharing similar interests in programming and technology."
 design:
-  theme: sb2nov
+  theme: engineeringclassic
+  page:
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.55in
+    right_margin: 0.55in
+  typography:
+    line_spacing: 0.6em
+    font_size:
+      body: 10pt
+      name: 30pt
+      section_titles: 1.4em
+  header:
+    space_below_name: 0.4cm
+    space_below_connections: 0.4cm
+    connections:
+      phone_number_format: international
+  section_titles:
+    space_above: 0.35cm
+    space_below: 0.2cm
+  sections:
+    space_between_regular_entries: 0.75em
+  entries:
+    date_and_location_width: 4.15cm
+    allow_page_break: false
+    highlights:
+      space_above: 0.06cm
+      space_between_items: 0.06cm
