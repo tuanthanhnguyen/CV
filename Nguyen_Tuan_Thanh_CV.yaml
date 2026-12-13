@@ -10,7 +10,7 @@ cv:
 
     education:
       - institution: High School for Gifted Students, VNU University of Science
-        area: Physics
+        area: Specialized Programme in Physics
         start_date: 2023-09
         end_date: 2026-06
         location: Hanoi, Vietnam
@@ -132,6 +132,7 @@ design:
       name: 30pt
       section_titles: 1.4em
   header:
+    alignment: center
     space_below_name: 0.4cm
     space_below_connections: 0.4cm
     connections:
@@ -149,4 +150,4 @@ design:
       space_between_items: 0.12cm
   templates:
     education_entry:
-      main_column: "**INSTITUTION**\nDEGREE_WITH_AREA -- LOCATION\nSUMMARY\nHIGHLIGHTS"
+      main_column: "**INSTITUTION**\n*DEGREE_WITH_AREA* -- LOCATION\nSUMMARY\nHIGHLIGHTS"
