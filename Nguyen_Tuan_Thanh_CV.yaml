@@ -6,7 +6,7 @@ cv:
   phone: "+84 941558254"
   sections:
     profile:
-      - "Aspiring electrical and electronics engineering student passionate about robotics, automation, and integrating hardware with software to solve real-world problems. Enjoys hands-on building, coding, sports, teamwork, and empowering others."
+      - "First-prize winner in the Vietnam National Physics Olympiad and aspiring Electrical and Electronic Engineering student interested in robotics, automation, and hardware-software integration. Combines a strong theoretical foundation in physics with hands-on engineering experience, independent technical exploration, and collaborative problem-solving."
 
     education:
       - institution: High School for Gifted Students, VNU University of Science
@@ -15,8 +15,8 @@ cv:
         end_date: 2026-06
         location: Hanoi, Vietnam
         highlights:
-          - "**GPA:** Grade 10: 9.8/10; Grade 11: 9.9/10; Grade 12: 9.9/10"
-          - "Ranked in the Top 1% of the class"
+          - "**GPA:** Grade 10: 9.8/10 | Grade 11: 9.9/10 | Grade 12: 9.9/10"
+          - "**Class Ranking:** Top 1%"
           - "**Standardized Test Scores:** SAT: 1560 | IELTS: 8.0"
     # Nên cap khoảng 3 năm gần đây
     honors_and_awards:
@@ -24,47 +24,47 @@ cv:
         start_date: 2025
         end_date: 2026
         highlights:
-          - Competed twice in the most prestigious Physics Olympiad for Vietnamese students. Ranked \#11 nationwide in 2026 and selected for the Team Selection Test to represent Vietnam in International Olympiads.
-          - Granted exemption from the National High School Graduation Examination and priority admission to universities by the Ministry of Education and Training.
+          - Ranked \#11 nationwide in 2026 and qualified for the national Team Selection Test for international Physics Olympiads.
+          - Granted exemption from the National High School Graduation Examination and priority university admission by the Ministry of Education and Training.
 
-      - name: "#28/442 Category A, Physics Brawl Online"
+      - name: "#28/442 in Category A - Physics Brawl Online"
         date: 2025
         highlights:
-          - "Participated the most popular internet competition for high-school Physics enthusiasts worldwide. Led a team of 5 to achieve a top-30 finish despite rampant AI-assisted score inflation."
+          - "Led a five-member team to a top-30 finish in an international physics competition, improving from 43rd place in 2024."
       - name: "Recipient of the Vallet Scholarship"
         date: 2025
         highlights:
-          - "Awarded the Vallet Scholarship by the Rencontres du Vietnam Foundation in recognition of outstanding academic performance and potential."
-      - name: "**Gold Medal**, HSGS Olympiad"
-        date: 2023
-        highlights:
-          - "Earned a gold medal in the HSGS Olympiad, competing with various gifted schools across Vietnam."
+          - "Awarded by the Rencontres du Vietnam Foundation in recognition of outstanding academic performance and potential."
       - name: "**First Prize**, VNU Physics Olympiad"
         date: 2025
         highlights:
-          - "Secured the first prize in the VNU Physics Olympiad, demonstrating exceptional understanding of advanced physics concepts."
+          - "Secured First Prize in the VNU Physics Olympiad, demonstrating a strong command of advanced physics concepts and analytical problem-solving skills."
+      - name: "**Gold Medal**, HSGS Olympiad"
+        date: 2023
+        highlights:
+          - "Earned a gold medal in the HSGS Olympiad, competing against students from gifted schools across Vietnam."
       - name: "**Ranked #1**, Hanoi City Physics Olympiad"
         date: 2023
         highlights:
-          - "Competed among ~300 reprentatives from students across 30 districts in Hanoi."
-          - "Ranked first in the city and was directly admitted to HSGS for the outstanding merit."
+          - "Competed against approximately 300 student representatives from 30 districts across Hanoi."
+          - "Ranked first in the city and received direct admission to HSGS in recognition of outstanding academic merit."
 
     engineering_projects:
+      - name: TV Box Bootloader Reverse Engineering | Independent Project
+        date: 2025
+        highlights:
+          - "Investigated and reverse-engineered the bootloader of a proprietary TV Box with the objective of running Linux, exploring its underlying hardware and software architectures."
+          - "Progressed across system layers from software API modifications to hardware-level debugging, including soldering debug probes and adjusting USB timing parameters."
+          - "Balanced experimental depth against the risk of hardware damage without access to a replacement unit, sharpening engineering judgment and creative problem-solving."
       - name: Ping-Pong Ball Automatic Server (Independent Project)
         date: 2021
         highlights:
-          - "Designed and built an automatic ping-pong ball launcher during Hanoi's COVID-19 lockdown to enable indoor practice and physical activity for family members."
+          - "Designed and built an automatic ping-pong ball launcher during Hanoi's COVID-19 lockdown to enable indoor table tennis practice and physical activity for family members."
           - "Repurposed an impeller as a driving wheel and assembled a working prototype using a utility switch and manually twisted wires."
           - "Applied hands-on experimentation to create a practical training device inspired by the repetitive ball-feeding methods used by table tennis coaches."
           - "Developed an interest in engineering through designing, building, and testing a device that addressed an everyday need."
           - "**Project Demonstration:** [https://youtube.com/shorts/SapTCcKxLS8?feature=share](https://youtube.com/shorts/SapTCcKxLS8?feature=share)"
-      - name: TV Box Bootloader Reverse Engineering (Independent Project)
-        date: 2025
-        highlights:
-          - "Reverse-engineered the bootloader of a proprietary TV Box to run Linux, uncovering manufacturer-obscured hardware and software patterns."
-          - "Progressed across system layers from software API modifications to hardware-level debugging, including soldering debug probes and adjusting USB timings."
-          - "Balanced experimental depth against hardware risk without access to a replacement unit, sharpening engineering judgment and creative problem-solving."
-
+    
     leadership_and_community_engagement:
       - company: Gifted Physics Club, Giang Vo Secondary School
         position: Teaching Assistant
@@ -79,8 +79,8 @@ cv:
         start_date: 2024
         end_date: 2025
         highlights:
-          - "Formed and led a team in an international online physics competition, coordinating problem-solving strategies and encouraging collaborative reasoning."
-          - "Promoted fair participation, integrity, and open discussion when evaluating different approaches."
+          - "Formed and led a five-member team in an international online physics competition, coordinating problem-solving strategies and encouraging collaborative reasoning."
+          - "Promoted fair participation, academic integrity, and open discussion when evaluating different approaches."
           - "Improved the team's performance from 43rd place in 2024 to 28th place in 2025."
       - company: Class Badminton Group
         position: Co-founder & Organizer
@@ -104,17 +104,29 @@ cv:
         end_date: 2025
         highlights:
           - "Pursued self-directed computer science learning through MOOCs, camps, hackathons, and seminars."
-          - "Built industry connections and learned directly from practicing software engineers, gaining practical insights into professional workflows and real-world software development."
+          - "Built industry connections with practicing software engineers, gaining practical insights into professional workflows and real-world software development."
           - "Collaborated with peers sharing similar interests in programming and technology."
+    
+    technical_skills:
+      - label: Programming
+        details: "C++, Python, and scripting for automation and data analysis."
+      - label: Electronics and Hardware
+        details: "Soldering, basic circuit assembly, hardware debugging, electromechanical prototyping."
+      - label: Software and Engineering Tools
+        details: "Linux, firmware analysis tools, software development tools."
+      - label: Technical Interests
+        details: "Robotics, automation, embedded systems, and hardware–software integration."
 design:
   theme: engineeringclassic
   page:
+    show_top_note: false
     top_margin: 0.5in
     bottom_margin: 0.5in
     left_margin: 0.55in
     right_margin: 0.55in
   typography:
-    line_spacing: 0.6em
+    font_family: "Arial"
+    line_spacing: 0.65em
     font_size:
       body: 10pt
       name: 30pt
@@ -125,15 +137,16 @@ design:
     connections:
       phone_number_format: international
   section_titles:
-    space_above: 0.35cm
-    space_below: 0.2cm
+    space_above: 0.45cm
+    space_below: 0.25cm
   sections:
-    space_between_regular_entries: 0.75em
+    space_between_regular_entries: 1em
   entries:
     date_and_location_width: 4.15cm
     allow_page_break: false
     highlights:
-      space_above: 0.06cm
-      space_between_items: 0.06cm
+      space_above: 0.1cm
+      space_between_items: 0.12cm
   templates:
-    top_note: "*Last updated on MONTH_ABBREVIATION DAY, YEAR*"
+    education_entry:
+      main_column: "**INSTITUTION**\nDEGREE_WITH_AREA -- LOCATION\nSUMMARY\nHIGHLIGHTS"

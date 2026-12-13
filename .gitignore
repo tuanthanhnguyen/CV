@@ -1,1 +1,4 @@
 /rendercv_output/
+/build/
+/.venv/
+.DS_Store
