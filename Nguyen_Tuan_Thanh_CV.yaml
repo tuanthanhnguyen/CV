@@ -150,4 +150,4 @@ design:
       space_between_items: 0.12cm
   templates:
     education_entry:
-      main_column: "**INSTITUTION**\n*DEGREE_WITH_AREA* -- LOCATION\nSUMMARY\nHIGHLIGHTS"
+      main_column: "**INSTITUTION**\n*AREA* -- LOCATION\nSUMMARY\nHIGHLIGHTS"
